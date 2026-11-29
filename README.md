@@ -1629,6 +1629,7 @@ algorithms, knowledgebase and AI technology.
 * [OSINT Framework](https://osintframework.com/) - Web based framework for OSINT.
 * [OSINT-Tool](https://www.osint-tool.com/) - A browser extension that gives you access to a suite of OSINT utilities (Dehashed, Epieos, Domaintools, Exif data, Reverse image search, etc) directly on any webpage you visit.
 * [OSINT.SH](https://osint.sh/) - Information Gathering Toolset.
+* [OSINTario](https://osintario.github.io) - Hey there, I hope you enjoy my free, curated directory of 220+ (and increasing) verified OSINT tools in Spanish, English and Portuguese (status, licence, sign-up/paid flags), plus Multi-OSINT Lite: browser-only lookups for domain, IP, username, email and image metadata.
 * [OsintStalker](https://github.com/milo2012/osintstalker) - Python script for Facebook and geolocation OSINT.
 * [Outwit](https://www.outwit.com) - Find, grab and organize all kinds of data and media from online sources.
 * [PGPKeyAnalyser](https://kriztalz.sh/pgp-key-analyser/) - Analyse and view the details of a PGP key online without having to download the asc file.
